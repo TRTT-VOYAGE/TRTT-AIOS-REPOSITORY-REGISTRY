@@ -1,4 +1,4 @@
-# TRTT-AIOS-REPOSITORY-REGISTRY
+# TRTT AIOS Repository Registry
 Repository inventory, ownership, classification, provenance and lifecycle registry.
 
 ---
